@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang = "en-us">
+<head>
+<title> Audio / vidio / image </title>
+</head>
+<body>
+<table width = "60%" align = "center" border = "1">
+
+<tr>
+<td> Image </td>
+<td> <img src = "dhvani.jpg" width = "200" height = "200"> </td>
+</tr>
+
+<tr>
+<td> Audio </td>
+<td> <audio src = "amba.mp3" controls autoplay>
+Your browser dose not support the audio element
+</audio> </td>
+</tr>
+
+<tr>
+<td> vidio </td>
+<td> <video width = "640" height = "480" src = "baby.mp4" controls>
+Your browser dose not support the audio element
+</video> </td>
+</tr>
+
+</table>
+</body>
+</html>
