@@ -1,0 +1,35 @@
+<!Doctype html>
+<html>
+<head>
+<title> Personal.html </title>
+</head>
+<form method = "Post" action = "Personal ditels.html" name = "Personal ditels">
+username : &nbsp; <input name = "username"><br>
+<br>
+password : <input name = "password" type = "password"><br>
+<br>
+address : &nbsp; &nbsp; &nbsp; <input name = "address"><br>
+<br>
+State : &nbsp; &nbsp; &nbsp; nbsp;
+<select name = "gujarat">
+<option> rajasthan </option>
+<option> panjab </option>
+<option> hariyana </option>
+<option> ahumdabad </option>
+</select>
+<br>
+<br>
+gender : <input name = "fimale" value = "fimale" type = "radio"><br>
+hobby : <input name = "reading" type = "checkbox">
+        <input name = "music" type = "checkbox">
+        <br>
+massage : <textarea cols = "40" rows = "3" name = "massage">
+</textarea><br>
+
+<input name = "submit" value = "submit" type = "submit">
+<input name = "reset" value = "reset" type = "reset">
+<br>
+
+</form>
+</body>
+</html>
