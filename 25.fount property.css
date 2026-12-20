@@ -1,0 +1,31 @@
+<!-- css font property example -->
+<!doctype html>
+<html>
+<head>
+  <title>css font property</title>
+  <style type="text/css">
+    body {
+      background-color: pink;
+    }
+    p.p1 {
+      font-family: verdana;
+      font-style: italic;
+      font-weight: bold;
+      font-size: 20px;
+      font-variant: small-caps;
+    }
+    #p2 {
+      font-family: Arial;
+      font-style: oblique;
+      font-weight: bolder;
+      font-size: x-large;
+      font-variant: normal;
+    }
+  </style>
+</head>
+<body>
+  <p>this is normal paragraph</p>
+  <p class="p1">this is paragraph-1 style</p>
+  <p id="p2">this is paragraph-2 style</p>
+</body>
+</html>
