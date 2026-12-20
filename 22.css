@@ -1,0 +1,10 @@
+<!-- CSS inclusion using inline method -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS using inline</title>
+</head>
+<body style="background-color: cyan;">
+  <h1 style="color: red;">welcome to cascading sheet</h1>
+</body>
+</html>
