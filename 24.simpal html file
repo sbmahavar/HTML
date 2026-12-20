@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<!-- CSS using external file -->
+<html>
+<head>
+  <title>CSS using external file</title>
+  <link rel="stylesheet" type="text/css" href="external.css">
+</head>
+<body>
+  <h1>Welcome to cascading style sheet</h1>
+</body>
+</html>
