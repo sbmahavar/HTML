@@ -1,0 +1,14 @@
+<!-- CSS using internal / embedded -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS using internal</title>
+    <style type="text/css">
+        body { background-color: cyan; }
+        h1 { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Cascading Style Sheet</h1>
+</body>
+</html>
