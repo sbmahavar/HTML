@@ -1,0 +1,19 @@
+<html>
+<head>
+    <title>JavaScript demo</title>
+</head>
+<body>
+    <script language="JavaScript">
+        var a = 20;
+        if (a == 10) {
+            document.write("a is equal to 10");
+        }
+        else if (a == 15) {
+            document.write("a is equal to 15"); // Fixed missing quote here
+        }
+        else {
+            document.write("a is not equal to 10, 15 or 20");
+        }
+    </script>
+</body>
+</html>
