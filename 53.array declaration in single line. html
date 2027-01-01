@@ -1,0 +1,14 @@
+<html>
+    <head>
+        <title>javascript demo</title>
+    </head>
+    <body>
+        <script language="javascript">
+            var myarray = new Array("BCA", "BBA", "B.Com", "B.A", "B.Sc");
+            for (i = 0; i <= 4; i++)
+            {
+                document.write(myarray[i] + "<br>");
+            }
+        </script>
+    </body>
+</html>
